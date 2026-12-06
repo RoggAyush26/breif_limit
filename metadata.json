@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn unstructured client requests into verified project briefs, deliverables, and prioritized client questions without guesswork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
